@@ -47,3 +47,28 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
 });
+
+import ProfileCard from '../../components/ProfileCard';
+
+export default function HomeScreen() {
+  return (
+    <ScrollView contentContainerStyle={styles.container}>
+      <ProfileCard
+        name="Alice"
+        jobTitle="React Native Developer"
+        imageUrl="https://picsum.photos/200/300"
+      />
+      <ProfileCard
+        name="Bob"
+        jobTitle="UI/UX Designer"
+        imageUrl="https://picsum.photos/200/301"
+      />
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    padding: 16,
+  },
+});
